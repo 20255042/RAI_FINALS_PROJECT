@@ -1,0 +1,49 @@
+body {
+  background-color: #f0ddd6;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  margin-top: 30px;
+}
+
+h1 {
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+button, .btn {
+  border-radius: 8px !important;
+}
+
+table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+table th {
+  background-color: #0d6efd;
+  color: white;
+  text-align: center;
+}
+
+table td {
+  vertical-align: middle;
+  text-align: center;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+input.form-control {
+  border-radius: 8px;
+  padding: 10px;
+}
+
+form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+}
