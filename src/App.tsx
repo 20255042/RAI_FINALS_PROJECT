@@ -27,10 +27,10 @@ function App(){
     
     <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="#/home" element={<Home />} />
-        <Route path="#/add" element={<Add />} />
-        <Route path="#/edit/:id" element={<Edit />} />
-        <Route path="#/student/:id" element={<Details />} />
+        <Route path="/home" element={<Home />} />
+        <Route path="/add" element={<Add />} />
+        <Route path="/edit/:id" element={<Edit />} />
+        <Route path="/student/:id" element={<Details />} />
 
         
         
